@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">My Constrain Layout</string>
+    <string name="fuel_request_title">Fuel Purchase Request</string>
+    <string name="employee_name_hint">Employee name</string>
+    <string name="fuel_type_label">Fuel type</string>
+    <string name="fuel_quantity_title">Quantity (gallons)</string>
+    <string name="fuel_quantity_hint">Enter fuel quantity</string>
+    <string name="date_label">Date</string>
+    <string name="date_hint">Select date (dd/mm/yyyy)</string>
+    <string name="observations_label">Observations</string>
+    <string name="observations_hint">Additional observations</string>
+    <string name="submit_request_button">Submit Request</string>
+    <string name="request_success">Fuel request submitted successfully</string>
+    <string name="request_success_without_observations">Fuel request submitted successfully without observations</string>
+    <string name="request_error">Please complete all required fields</string>
+    <string name="invalid_date_format">Invalid date format. Use dd/mm/yyyy</string>
+    <string-array name="fuel_types">
+        <item>Regular Gasoline</item>
+        <item>Extra Gasoline</item>
+        <item>ACPM</item>
+    </string-array>
+</resources>
